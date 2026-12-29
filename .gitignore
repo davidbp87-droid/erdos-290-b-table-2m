@@ -1,0 +1,8 @@
+chunks/
+rat_chunks/
+b_table.txt
+rat_table.txt
+padic290
+rat290
+__pycache__/
+*.tmp
